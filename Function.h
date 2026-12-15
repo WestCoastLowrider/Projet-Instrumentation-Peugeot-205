@@ -1,2 +1,3 @@
 
-
+float getTempSensorValue();
+int getTachymeterValue();
