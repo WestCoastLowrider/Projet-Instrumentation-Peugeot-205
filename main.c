@@ -96,18 +96,24 @@ int main(void)
   
   /* USER CODE */
   int i = 0, j = 0;
+  int R1 = 10000;
+ float Temp;
  
   HD44780_init(&lcd);
   HAL_Delay(10);
   
   while (1)
   {
-    if(j==4) j=0; 
+    if(j==3) j=0; 
     HD44780_cursor_to(&lcd, i, j);
     HD44780_put_str(&lcd, "Fuck my wife !!!");
     ThisThread::sleepfor(200);
     j+=1;
-    
+
+    Temp = getTempValue(R1);
+    HD44780_cursor_to(&lcd, 0, 1);
+    HD44780_put_str(&lcd, "Water Temp. : " + Temp + " °C");
+    //PrintValue(Temp);
   }
 }
 
