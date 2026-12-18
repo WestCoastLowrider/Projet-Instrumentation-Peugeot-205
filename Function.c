@@ -2,12 +2,11 @@
 
 float getTempSensorValue(int R1)
 {
-  float Temp;
-  float SensorVoltage = 0;//Read GPIO value
+  SensorVoltage = 0;//Read GPIO value
 
-  float SensorValue = (SensorVoltage*R1)/(3.3-SensorVoltage)
-  
-    
+  SensorValue = (SensorVoltage*R1)/(3.3-SensorVoltage)
+  Temp = ;
+  return Temp;
 }
 
 int getTachymeterValue()
