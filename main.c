@@ -18,7 +18,7 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
-
+#include "Function.h"
 #include "HD44780.h"
 
 HD44780 lcd = {
